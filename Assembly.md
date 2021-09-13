@@ -1,8 +1,6 @@
-# Assembly
-
 It's of course beneficial if you've worked with electronics and soldered before, otherwise this project is a good opportunity to learn :wink:.
 
-## Pacing unit
+# Pacing unit
 
 * get [pcb](https://github.com/loslab/easypace/tree/main/pcb/Easypace_v3) (order from e.g. [oshpark](https://oshpark.com/) or [aisler](https://aisler.net/)/ etch yourself)
 * get needed components listed in [bom](https://github.com/loslab/easypace/blob/main/bom.pdf)
@@ -33,7 +31,7 @@ It's of course beneficial if you've worked with electronics and soldered before,
 ![](img/assembly_top.jpg)
 ![](img/assembly_bottom.jpg)
 
-## Connectors/ Connectorboard
+# Connectors/ Connectorboard
 
 You can directly use the signal outputs from pinheaders of the pacer, or add an additional Connectorboard via a flat ribbon cable. The Connectorboard provides a simple interface to all 4 signals, such that connections to the sample can be easily adjusted by attaching alligator clips. A typical usecase is to place the pacer on a fixed spot and mount the connectorboard somewhere close to the samples (we used to use a 3d-printed holder where samples could be placed and where the connectorboard was directly mounted). Then the connectorboard can be, e.g., placed together with the samples into an incubator an can be connected via the flat ribbon cable to the pacer outside.
 
@@ -60,7 +58,7 @@ In general, the connectorboard provides the connection from the flatband cable t
 
 ![](img/crimping.jpg)
 
-## Finished parts
+# Finished parts
 
 After assembly, you should have following parts and everything is ready for performing experiments :rocket: :
 

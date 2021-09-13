@@ -1,6 +1,4 @@
-# Application
-
-## Connections
+# Connections
 
 After assembly you should have following parts (Connector-PCB + cables only if wanted):
 ![](img/finished_parts.jpg)
@@ -22,7 +20,7 @@ After assembly you should have following parts (Connector-PCB + cables only if w
 
 ---
 
-## Manual control
+# Manual control
 
 * navigate menu with rotary encoder (turn + push)
 * you can set (cf. following annotated measured signal to clarify parameters)
@@ -37,7 +35,7 @@ After assembly you should have following parts (Connector-PCB + cables only if w
 ![](img/param_explanation.jpg)
 
 ---
-## Remote control
+# Remote control
 
 By connecting the Arduino Nano via an USB-cable to a computer, you can control the pacer remotely. You need to establish a Serial connection to the virtual COM-Port where the Arduino is connected at baudrate 9600. Then you can send commands to the arduino and adjust all pacing parameters remotely:
 
