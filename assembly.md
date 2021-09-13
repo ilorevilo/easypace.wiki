@@ -4,13 +4,13 @@ It's of course beneficial if you've worked with electronics and soldered before,
 
 ## Pacing unit
 
-* get [pcb](https://github.com/loslab/easypace/tree/master/pcb/Easypace_v3) (order from e.g. [oshpark](https://oshpark.com/) or [aisler](https://aisler.net/)/ etch yourself)
-* get needed components listed in [bom](https://github.com/loslab/easypace/blob/master/bom.pdf)
-* order/ lasercut [housing](https://github.com/loslab/easypace/blob/master/cad/enclosure.svg) in 2 mm PMMA if desired. I admit it's not the nicest housing ever designed, so feel free to adjust provided file. This housing was a rough prototype providing cutouts to access relevant parts and was glued together only with tape on the sides.
+* get [pcb](https://github.com/loslab/easypace/tree/main/pcb/Easypace_v3) (order from e.g. [oshpark](https://oshpark.com/) or [aisler](https://aisler.net/)/ etch yourself)
+* get needed components listed in [bom](https://github.com/loslab/easypace/blob/main/bom.pdf)
+* order/ lasercut [housing](https://github.com/loslab/easypace/blob/main/cad/enclosure.svg) in 2 mm PMMA if desired. I admit it's not the nicest housing ever designed, so feel free to adjust provided file. This housing was a rough prototype providing cutouts to access relevant parts and was glued together only with tape on the sides.
 
 ---
 
-* solder all parts on the pcb following the [schematic](https://github.com/loslab/easypace/tree/master/pcb/Easypace_v3)
+* solder all parts on the pcb following the [schematic](https://github.com/loslab/easypace/tree/main/pcb/Easypace_v3)
     * start with lowest parts first
     * insert ICs + Arduino into socket only after soldering
     * take care of the correct LED-orientation (long lead = pos pin)
@@ -20,7 +20,7 @@ It's of course beneficial if you've worked with electronics and soldered before,
 * insert and fix barrel connector and rocker switch to housing. Connect GND pin of barrel connector directly with GND of board. Connect + 12 V pin of barrel connector to switch (not important which pin), connect the other pin of the switch to VIn on board. Make sure to isolate connections with heat shrink tube (example seen in upper right of image).
 * fix display (you need some screws which you might have at hand, they are not mentioned in the bom) + rotary encoder in enclosure top. Connect display and rotary encoder via jumper wires to respective pinheders on the board.
 * place enclosure top on rest of enclosure and fix enclosure with tape/ screws
-* flash [firmware](https://github.com/loslab/easypace/tree/master/Easypace_fw) onto Arduino Nano via Arduino IDE
+* flash [firmware](https://github.com/loslab/easypace/tree/main/Easypace_fw) onto Arduino Nano via Arduino IDE
 * the firmware makes use of following libraries, so make sure to install them before flashing (either via the library manager or by adding the .zip-library):
     * [LiquidCrystal_I2C](https://github.com/johnrickman/LiquidCrystal_I2C) (display control)
     * [CommandParser](https://github.com/Uberi/Arduino-CommandParser) (parsing serial commands)
@@ -39,8 +39,8 @@ You can directly use the signal outputs from pinheaders of the pacer, or add an 
 
 In general, the connectorboard provides the connection from the flatband cable to four 2-pin alligator clips. 100 Ohm resistors are added additionally to protect the pacing circuit of short-circuits. These resistors  can be changed/ omitted if desired.
 
-* get [Connectorboard pcb](https://github.com/loslab/easypace/tree/master/pcb/Connectorboard)
-* get needed components listed in [bom](https://github.com/loslab/easypace/blob/master/bom.pdf)
+* get [Connectorboard pcb](https://github.com/loslab/easypace/tree/main/pcb/Connectorboard)
+* get needed components listed in [bom](https://github.com/loslab/easypace/blob/main/bom.pdf)
 
 ---
 

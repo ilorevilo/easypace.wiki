@@ -68,10 +68,10 @@ You always need to specify parameters for both channels. You can establish a Ser
 
 If you want to run a longer experiment where you repeatedly vary pacing parameters, it makes sense to write a macro which executes desired commands.
 
-You can use, e.g., [Tera Term](https://osdn.net/projects/ttssh2/releases/) to write a macro in their "Tera Term Language (TTL)" to define a sequence of commands to the pacer. Some examples of macros controlling the pacer are listed in the [scripts folder](https://github.com/loslab/easypace/tree/master/scripts/Teraterm).
+You can use, e.g., [Tera Term](https://osdn.net/projects/ttssh2/releases/) to write a macro in their "Tera Term Language (TTL)" to define a sequence of commands to the pacer. Some examples of macros controlling the pacer are listed in the [scripts folder](https://github.com/loslab/easypace/tree/main/scripts/Teraterm).
 
 Another option for a scripted control of the pacer is writing the macro as a Python script, which gives you advanced control (e.g. if you want to simultaneously control  a pump).
 
 If you don't want to go through a full install of Python, or, e.g., need your institute's IT to provide you with admin right for an installation, you can also work with WinPython (e.g. [WinPythonZero](https://sourceforge.net/projects/winpython/files/WinPython_3.4/3.4.3.7/WinPython-64bit-3.4.3.7Zero.exe/download) offers a version with small footprint), which is a portable Python version and does not need any installation. Just copy your script to the WinPython folder, open "WinPython Command Prompt.exe" and call `python scriptname.py`. Bear in mind, that you have to specify the correct COM-port in your script.
 
-You can also find examples of Python scripts in the [scripts folder](https://github.com/loslab/easypace/tree/master/scripts/Python)
+You can also find examples of Python scripts in the [scripts folder](https://github.com/loslab/easypace/tree/main/scripts/Python)
