@@ -4,7 +4,7 @@ It's of course beneficial if you've worked with electronics and soldered before,
 
 * get [pcb](https://github.com/loslab/easypace/tree/main/pcb/Easypace_v3) (order from e.g. [oshpark](https://oshpark.com/) or [aisler](https://aisler.net/)/ etch yourself)
 * get needed components listed in [bom](https://github.com/loslab/easypace/blob/main/bom.pdf)
-* order/ lasercut [housing](https://github.com/loslab/easypace/blob/main/cad/enclosure.svg) in 2 mm PMMA if desired. I admit it's not the nicest housing ever designed, so feel free to adjust provided file. This housing was a rough prototype providing cutouts to access relevant parts and was glued together only with tape on the sides.
+* order/ lasercut [housing](https://github.com/loslab/easypace/tree/main/cad) in 2 mm PMMA if desired. I admit it's not the nicest housing ever designed, so feel free to adjust provided file. This housing was a rough prototype providing cutouts to access relevant parts and was glued together only with tape on the sides.
 
 ---
 
